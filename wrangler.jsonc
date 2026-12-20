@@ -36,6 +36,8 @@
   // `preview_database_id` 로 하면 로컬 개발도 그 id 의 빈 DB 를 쓰게 돼서 이렇게 둔다. 배포에는 쓰지 않는다.
   "env": {
     "migrate-preview": {
+      // 비워 두지 않으면 운영 도메인을 물려받아, 실수로 배포했을 때 도메인을 가져간다
+      "routes": [],
       "vars": { "GITHUB_CLIENT_ID": "Iv23liwu6Ob75w8NcAX9" },
       "d1_databases": [
         {
